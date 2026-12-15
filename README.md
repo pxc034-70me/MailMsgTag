@@ -1,6 +1,6 @@
 # Outlookメール保存(エクスポート)アドイン (VSTO)<br>
 '========================================================================<br>
-【ソフト名】　MailMsgTag for Outlook (Version 2026.11)<br>
+【ソフト名】　MailMsgTag for Outlook (Version 2026.12)<br>
 【著 作 者】　冨田 敏<br>
 【種　　別】　フリーソフトウェア (無料)<br>
 【動作環境】　Windows 10 / 11 (64bit / 32bit)<br>
